@@ -1,4 +1,3 @@
-## Access
 <p align="center">
 Omnis is located within it's own galaxy and can be reached using a wormhole located on top of Rutilicus' star (the system the player starts in), or alternatively a custom start is available to start the game at Omnis. Starting the game using the custom start will give the player a credit value at the limit of integer breaking, so there's no need to worry about going broke!
 <p align="center">
