@@ -10,6 +10,7 @@
 
 **Contributing**
 - [Help wanted](https://github.com/DarcyManoel/-Omnis/wiki/Help-Wanted)
+- [Competition](https://github.com/DarcyManoel/-Omnis/wiki/Competition)
 
 **Contact Me!**
 - [Discord](https://discordapp.com/users/941249990410502194)
