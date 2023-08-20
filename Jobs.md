@@ -1,3 +1,5 @@
+<p align="center">
+
 There are various jobs that expand the players freedom using Omnis, foremost is the tutorial conversation that can be returned to at any point to access additional information about what Omnis does. Plugins can add jobs that only offer in Omnis to serve as a testing or settings menu, for examples of this, see [Mega Freight](https://github.com/1010todd/Mega-Freight).
 
 ### Available jobs are as follows:
