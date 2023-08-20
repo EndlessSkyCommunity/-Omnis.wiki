@@ -8,6 +8,9 @@
 - [Arena](https://github.com/Adde-Endless-Sky-Mods/-Omnis/wiki/Arena)
 - [Jobs](https://github.com/Adde-Endless-Sky-Mods/-Omnis/wiki/Jobs)
 
+**Contributing**
+- [Help wanted](https://github.com/DarcyManoel/-Omnis/wiki/Help-Wanted)
+
 **Contact Me!**
 - [Discord](https://discordapp.com/users/941249990410502194)
 - [Email](mailto:darcman00@gmail.com)
