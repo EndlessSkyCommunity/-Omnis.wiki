@@ -5,3 +5,4 @@ In order of release, known competitors are:
 - [All Content Plugin](https://github.com/endless-sky/all-content-plugin)
 - [World Forge](https://github.com/EndlessSkyCommunity/world-forge)
 - [Ciu Kreo](https://github.com/RestingImmortal/Ciu-Kreo)
+
