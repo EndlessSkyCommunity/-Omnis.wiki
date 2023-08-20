@@ -1,4 +1,4 @@
-# Wiki Navigation
+## Wiki Navigation
 ### Home
 - [Welcome](https://github.com/Adde-Endless-Sky-Mods/-Omnis/wiki#welcome-to-the-omnis-wiki)
 ### Features
