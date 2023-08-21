@@ -5,3 +5,4 @@ There are various jobs that expand the players freedom using Omnis, foremost is 
 2. Reveal Map:<br><kbd>A manual option to reveal the game map, as opposed to the automatic variant of this mission.</kbd>
 3. Swizzle Picker:<br><kbd>Opens a menu with choices for every colour scheme able to be applied to ships, including filters.</kbd>
 4. Toggle Variants:<br><kbd>Adds every ship variant to their respective sales areas, this is the most helpful tool available on the job board.</kbd>
+4. Credit Influx:<br><kbd>Gives 1 billion credits to the player, and is only available if not starting a save with the Omnis custom start.</kbd>
