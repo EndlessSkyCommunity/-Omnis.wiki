@@ -4,4 +4,4 @@ Each faction system is positioned relative to the galactic position of their hom
 <p align="center">
 <kbd><img width="750" alt="image" src="https://github.com/Adde-Endless-Sky-Mods/-Omnis/assets/32188044/7dcf66f0-0b62-4a83-9542-c8b6c42a5b37"></kbd>
 <p align="center">
-The composition of these systems are subject to a custom script that formats ships correctly for the arena to function, the rest of the systems are identical to each other in everything except sales content.
+The composition of these systems are subject to a custom script that formats ships correctly for the arena to function, the rest of the systems are identical to each other in everything except sales and arena content.
