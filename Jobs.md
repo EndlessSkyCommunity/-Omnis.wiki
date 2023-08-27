@@ -1,4 +1,6 @@
-There are various jobs that expand the players freedom using Omnis, foremost is the tutorial conversation that can be returned to at any point to access additional information about what Omnis does. Plugins can add jobs that only offer in Omnis to serve as a testing or settings menu, for examples of this, refer to the Mod Settings created and used by Omnis.
+There are various jobs that expand the players freedom using Omnis. Some of the customisation that Omnis allows for uses the global conditions mechanic to echo conditions through every save.
+
+Plugins can add jobs that only offer in Omnis to serve as a testing or settings menu, for examples of this, refer to the Mod Settings created and used by Omnis. It is encouraged to appropriate the Mod Settings job data for your own use.
 
 ### Available Jobs
 1. Mod Settings<br>
