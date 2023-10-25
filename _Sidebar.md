@@ -6,7 +6,7 @@
 - [Access](https://github.com/Adde-Endless-Sky-Mods/-Omnis/wiki/Access)
 - [Map](https://github.com/Adde-Endless-Sky-Mods/-Omnis/wiki/Map)
 - [Arena](https://github.com/Adde-Endless-Sky-Mods/-Omnis/wiki/Arena)
-- [Jobs](https://github.com/Adde-Endless-Sky-Mods/-Omnis/wiki/Jobs)
+- [Settings](https://github.com/DarcyManoel/-Omnis/wiki/Settings)
 
 **Contributing**
 - [Help wanted](https://github.com/DarcyManoel/-Omnis/wiki/Help-Wanted)
