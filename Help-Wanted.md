@@ -1,3 +1,5 @@
 Omnis is a popular plugin for the open-source game [Endless Sky](https://github.com/endless-sky/endless-sky) and as such, is open source itself. There is no end goal as it's difficult to define a logical finish line on a community asset, the ideal scenario is that Omnis stays up to date and maintains a fast turn-around for supporting newly added content in Endless Sky.
 
 At present, the greatest issue is a lack of coherence across the many plugins for the Endless Sky. As such, you can help by contributing correct support data for Omnis into other plugins you find on Github. Any issues or suggestions you can raise for Omnis directly would be greatly appreciated, you can contact me directly using the links provided at the bottom of the sidebar, alternatively you can submit either an [issue](https://github.com/DarcyManoel/-Omnis/issues) or [pull request](https://github.com/DarcyManoel/-Omnis/pulls).
+
+If you are interested in contributing directly, see the pinned [issue](https://github.com/DarcyManoel/-Omnis/issues/55) for unfinished areas.
