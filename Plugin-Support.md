@@ -1,5 +1,3 @@
-(THIS PAGE IS CURRENTLY A WORK IN PROGRESS AND NOT TO BE TRUSTED)
-
 ## Adding new ships and outfits to Omnis' facilities
 
 Omnis supports plugin integration, where it is possible to easily add ships and outfits from plugins to the shipyards and outfitters on the planets of Omnis. An Omnis Setting exists to turn plugin integration on and off, so that it is easy to see what is vanilla and what is not.
