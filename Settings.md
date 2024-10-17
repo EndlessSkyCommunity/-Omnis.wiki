@@ -16,6 +16,8 @@ Plugins can add missions to the job board that only offer in Omnis to serve as a
 <kbd>Opens a menu with choices for every color scheme able to be applied to ships, including filters.</kbd>
 1. Wormhole Adder/Remover<br>
 <kbd>Lets the player choose whether wormholes will be in faction systems or just Rutilicus.
+1. Storyline Skipper<br>
+<kbd>The player can skip ahead in some of the longer storylines. These are the Free Worlds, Remnant, and Wanderer campaigns.
 1. Mod Settings<br>
    - Automatic Map Reveal<br>
 <kbd>When enabled, vanilla and supported plugins' systems will be revealed in every save upon landing on Omnis.
