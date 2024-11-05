@@ -17,7 +17,7 @@ where `"Incipias Mining Laser"` is replaced by the name of the new outfit.
 
 ## Arena
 
-A useful tool for generating the Arena is the [Arena Creator](https://darcymanoel.github.io/Endless-Sky-Lists/). You load in the data of the ships you would like to make an Arena for. Press `Omnis Arena` and the site will give you a list of the code to add in the Arena if you are requesting for this arena to be pulled into the main Omnis repository. Otherwise, use `Omnis Arena Filtered`. To generate the fleet/planet definitions, use `Omnis Arena Ships`.
+A useful tool for generating the Arena is the [Arena Creator](https://thegiraffe3.github.io/Endless-Sky-Lists/). You load in the data of the ships you would like to make an Arena for. Press `Omnis Arena` and the site will give you a list of the code to add in the Arena if you are requesting for this arena to be pulled into the main Omnis repository. Otherwise, use `Omnis Arena Filtered`. To generate the fleet/planet definitions, use `Omnis Arena Ships`.
 
 ## New Aliens
 
